@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="../global/navigation.css">
+  </head>
+  <body>
+      
+    <div class="header">
+        <div class="content">
+            <div class="header-text">
+                <h1>Let's Keep Our<br>River Clean Together</h1>
+                <p>Join Now To Make An Impact</p>
+            </div>
+            <div class="donation">
+                <h1>Total Donation : £94504</h1>
+            </div>
+        </div>
+    </div>
+    <nav>
+    <ul class="navlist">
+        <li><a href="#">Home</a></li>
+        <li><a href="../Cleaning/cleaning.html">Cleaning</a></li>
+        <li><a href="#">Event</a></li>
+        <li><a href="#">Donation</a></li>
+
+        <!-- Login/Logout button -->
+        <li id="nav-auth">
+            <a href="login.html" id="auth-btn" style="background-color:#345acc;">Login</a>
+        </li>
+    </ul>
+</nav>
+    <main>
+      <section>
+                <form class="center" novalidate>
+                    <label class="textInput" for="email">Email:</label>
+                    <input type="email" id="email" name="email" required><br>
+
+                    <label class="textInput" for="password">Password:</label>
+                    <input type="password" id="password" name="password" required minlength="8"><br>
+
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember" name="remember" value="remember">
+                        <label for="remember">Remember me</label><br><br>
+                    </div>
+
+                    <input type="button" id="loginButton" value="Login" onclick="loginUser()">
+                    <br>
+
+                    <div class="create-account">
+                        Don't have an account? <a href="registration-real.html">Register here</a>
+                    </div>
+                    
+                    <br>
+                    <a href="" id="resetPass">Forgot your password?</a>
+
+                </form>
+            </section>
+    </main>
+<div class="resetform" id="resetform">
+    <form action="" class="center reset" >
+            <label class="textInput" for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            <button onclick="resetPass()">submit</button>
+    </form>
+</div>
+    
+
+
+    
+    <script>
+  window.onload = updateNavbar;
+</script>
+<script src="loginAuth.js"></script>
+<script src="resetPass.js"></script>
+  </body>
+</html>

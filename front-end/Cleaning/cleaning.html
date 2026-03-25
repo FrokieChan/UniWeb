@@ -1,0 +1,133 @@
+<!doctype html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save the River</title>
+    <link rel="stylesheet" href="../global/navigation.css">
+    <link rel="stylesheet" href="cleaning.css">
+    <link rel="stylesheet" href="admin-form.css">
+
+  </head>
+  <body>
+      
+    <!-- header banner -->
+    <div class="header">
+        <div class="content">
+            <div class="header-text">
+                <h1>Let's Keep Our<br>River Clean Together</h1>
+                <p>Join Now To Make An Impact</p>
+            </div>
+            <div class="donation">
+                <h1>Total Donation : £94504</h1>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- navigation -->
+    <nav>
+            <ul class=navlist>
+                <li><a  href="/Home" >Home</a></li>
+                <li><a  href="cleaning.html" style="background-color: #5469AA;">Cleaning</a></li>
+                <li><a  href="/Help">Event</a></li>
+                <li><a  href="/Help">Donation</a></li>
+                <li id="nav-auth">
+                  <a href="../login/login.html" id="auth-btn" >Login</a>
+                </li>
+            </ul>
+
+            
+    </nav>
+
+
+    <!-- event card -->
+    <div class="grid" id="grid">
+      <div class="event-card">
+        <div class="Date"> 2025-12-12</div>
+                <div class="river-name">River Wallbrook </div>
+                <div class="time">10:00-13:00</div>
+                <div class="diplay-text">Join our cleaning program today to maintain river pollution</div>
+                <button class="join" onclick="login_check()" >Join Crew</button>
+      </div>
+      <div class="event-card">
+        <div class="Date"> 2025-12-20</div>
+                <div class="river-name">River Wandle </div>
+                <div class="time">10:00-13:00</div>
+                <div class="diplay-text">Join our cleaning program today to maintain river pollution</div>
+                <button class="join" onclick="login_check()" >Join Crew</button>
+      </div>
+    </div>
+      
+    
+
+    <!-- admin cleaning event adding option -->
+    <div class="add-button">
+      <button  class="add" id="add-activity" >Add Activities</button>
+    </div>
+    
+    <div class="cleaning-popup" id="cleaning-popup">
+      <div class="add-form">
+          <form  id="event-form">
+            
+              <label for="date">Date</label>
+              <input type="date" name="date" id="date" required>
+              <p class="date-error" id="date-error">Date must be at least 2 weeks from today</p>
+              <p class="day-error" id="day-error">Date has to be on weekends</p>
+              <label for="location">Location </label>
+              <select name="location" id="river" required>
+                <option value="River Thames-Canary Wharf">River Thames - Canary Wharf</option>
+                <option value="River Thames- South Bank">River Thames - South Bank</option>
+                <option value="River Wallbrook">River Wallbrook</option>
+                <option value="River Tyburn">River Tryburn</option>
+                <option value="River Wandle">River Wandle</option>
+                <option value="River Fleet">River Fleet</option>
+                <option value="River Medway">River Medway</option>
+              </select>
+              
+              <label for="time">Start Time</label>
+              <input type="time" name="time" id="start-time" required>
+              <p class="time-error" id="time-error">Cleaning event cannot be starting before 09:00 or after 14:00</p>
+
+              <label for="time">Finish Time</label>
+              <input type="time" name="time" id="end-time" disabled>
+
+              <label for="description">Description</label>
+              <textarea type="text" name="description" id="text"></textarea>
+              <div class="form-button">
+                <button type="submit" class="submit-button" onclick="addcard()">Submit</button>
+                <button  class="cancel-button">Cancel</button>
+              </div>
+            </form>
+        </div>
+    </div>
+  
+
+
+
+    <!-- login detection display-->
+
+  <div class="login_check">
+    <h1>LOGIN REQUIRED!!</h1>
+     <p>You will be redirected to login page in</p>
+     <p id="count">5</p>
+
+  </div>
+  <!-- join massage-->
+   <div class="joined">
+      <h1>Thank you very much</h1>
+     <p>For joining our cleaning event</p>
+    </div>
+    
+     
+
+ 
+
+
+
+        
+    
+    <script src="cleaning.js"></script>
+    <script src="addingFunction.js"></script>
+  <script src="../login/loginAuth.js"></script>
+  </body>
+</html>

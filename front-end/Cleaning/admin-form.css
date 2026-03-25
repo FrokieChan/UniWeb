@@ -1,0 +1,101 @@
+.add-button{
+  margin-top:  30px;
+  display: flex;
+  justify-content: center; 
+}
+
+.add{
+  width: 20%;
+}
+
+
+
+button:hover {
+  background: #19a24c;
+}
+
+
+
+.add-form {
+  display: block;
+ 
+  width: 420px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 18px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+  
+}
+
+.add-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-form label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #003366;
+  margin-bottom: 6px;
+}
+
+.add-form input,
+.add-form select {
+  height: 36px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: none;
+  background: #d9d9d9;
+  margin-bottom: 18px;
+  font-size: 15px;
+}
+
+.add-form textarea[type="text"] {
+  height: 60px; 
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: none;
+  background: #d9d9d9;
+  margin-bottom: 18px;
+}
+
+
+
+
+
+
+
+.submit-button{
+  width: 20%;
+}
+.cancel-button{
+  width: 20%;
+  background-color: red;
+  
+} 
+.cancel-button:hover{
+  background-color: rgb(148, 8, 8);
+}
+
+.date-error,.time-error,.day-error{
+  display: none;
+  color: red;
+  font-size: 12px;
+  margin: 0px;
+}
+
+
+
+.cleaning-popup{
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: none;
+  background-color: #1E40AF80;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+}
+  
